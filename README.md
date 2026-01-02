@@ -89,7 +89,7 @@ This confirms the dataset is clean and does not require imputation.
 * Age shows a moderate positive relationship
 * High charges are often associated with smokers (visible as outliers)
 
----
+
 
 ## 📌 Key Insights
 
@@ -98,25 +98,5 @@ This confirms the dataset is clean and does not require imputation.
 * Age and BMI influence charges, but smoking status plays a major role
 * Dataset is clean and well-structured
 
----
-
-## 🛠️ Tools & Libraries Used
-
-* Python
-* NumPy
-* Pandas
-* Matplotlib
-* Seaborn
-
----
-
-## 🚀 Future Scope
-
-* Feature encoding (categorical variables)
-* Building regression models
-* Predicting insurance charges
-* API integration using FastAPI
-
----
 
 ✨ This project is a strong foundation for **Data Analysis, Data Science, and ML workflows**, and is ideal for showcasing on GitHub or in a portfolio.
