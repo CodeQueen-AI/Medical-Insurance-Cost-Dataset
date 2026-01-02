@@ -1,8 +1,6 @@
 # 📊 Insurance Charges Data Analysis
 
-This project focuses on **exploratory data analysis (EDA)** of an insurance dataset to understand the factors affecting medical insurance charges. The analysis is structured step-by-step, making it beginner-friendly and portfolio-ready.
-
----
+This project focuses on **exploratory data analysis (EDA)** of an insurance dataset to understand the factors affecting medical insurance charges. The analysis is structured step-by-step, making it beginner-friendly and portfolio-ready
 
 ## 📁 Dataset Overview
 
@@ -10,7 +8,6 @@ The dataset contains information about individuals and their medical insurance c
 
 **Target Variable:** `charges` – represents the medical insurance cost.
 
----
 
 ## 🧩 Section 01: Data Acquisition & Setup
 
@@ -22,7 +19,6 @@ In this step, we:
 
 This step ensures the dataset is properly loaded and ready for analysis.
 
----
 
 ## 🔍 Section 02: Dataset Exploration
 
@@ -34,7 +30,6 @@ Here, we performed an initial exploration of the dataset:
 
 This helps in understanding data distribution, ranges, and basic statistics.
 
----
 
 ## 🧠 Section 03: Feature Identification
 
@@ -45,7 +40,7 @@ Features were categorized into:
 
 We also counted the total number of numerical and categorical features, which is essential for further preprocessing and modeling.
 
----
+
 
 ## 🎯 Section 04: Target Variable Analysis
 
@@ -57,7 +52,6 @@ The target variable `charges` was analyzed in detail:
 
 This step improves data understanding and prepares it for machine learning models.
 
----
 
 ## 🧹 Section 05: Missing Values Analysis
 
@@ -73,7 +67,7 @@ Result:
 
 This confirms the dataset is clean and does not require imputation.
 
----
+
 
 ## 📦 Section 06: Outlier Detection & Visualization
 
